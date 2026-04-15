@@ -1,0 +1,418 @@
+2026-04-01 11:16:50,660 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有1条消息。
+2026-04-01 11:16:50,660 - agent - DEBUG - middleware.py:42 - [log_before_model]HumanMessage | 周日去哪里玩比较好
+2026-04-01 11:16:53,328 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：get_current_month
+2026-04-01 11:16:53,328 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{}
+2026-04-01 11:16:53,329 - agent - INFO - middleware.py:24 - [tool monitor]工具get_current_month调用成功
+2026-04-01 11:16:53,330 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有3条消息。
+2026-04-01 11:16:53,331 - agent - DEBUG - middleware.py:42 - [log_before_model]ToolMessage | 今天是：2026年04月01日 星期三
+2026-04-01 11:16:55,792 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：rag_summarize
+2026-04-01 11:16:55,792 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{'query': '江西 周边游 景点推荐'}
+2026-04-01 11:17:03,758 - agent - INFO - middleware.py:24 - [tool monitor]工具rag_summarize调用成功
+2026-04-01 11:17:03,759 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有5条消息。
+2026-04-01 11:17:03,760 - agent - DEBUG - middleware.py:42 - [log_before_model]ToolMessage | 江西周边游推荐景点包括：庐山风景名胜区（位于九江，以避暑、瀑布、云海和历史著称，适合夏冬季节，强度中等）；滕王阁（位于南昌，为江南三大名楼之一，具历史与夜景特色，四季皆宜，强度低）。滕王阁还可体验诗词背诵免票、赣江夜游及《寻梦滕王阁》光影秀。
+2026-04-01 11:17:06,722 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：get_weather
+2026-04-01 11:17:06,722 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{'city': '九江'}
+2026-04-01 11:17:06,722 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：get_weather
+2026-04-01 11:17:06,722 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{'city': '南昌'}
+2026-04-01 11:17:08,882 - agent - INFO - middleware.py:24 - [tool monitor]工具get_weather调用成功
+2026-04-01 11:17:08,884 - agent - INFO - middleware.py:24 - [tool monitor]工具get_weather调用成功
+2026-04-01 11:17:08,884 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有8条消息。
+2026-04-01 11:17:08,884 - agent - DEBUG - middleware.py:42 - [log_before_model]ToolMessage | 【江西省南昌市出行天气参考】
+数据发布时间：2026-04-01 11:03:32
+- 2026-04-01: 晴, 温度 11℃ ~ 22℃
+- 2026-04-02: 中雨, 温度 13℃ ~ 18℃
+- 2026-04-03: 中雨, 温度 13℃ ~ 19℃
+2026-04-01 11:22:10,816 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有1条消息。
+2026-04-01 11:22:10,816 - agent - DEBUG - middleware.py:42 - [log_before_model]HumanMessage | 明天去哪里玩比较好
+2026-04-01 11:22:13,513 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：get_current_month
+2026-04-01 11:22:13,513 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{}
+2026-04-01 11:22:13,513 - agent - INFO - middleware.py:24 - [tool monitor]工具get_current_month调用成功
+2026-04-01 11:22:13,513 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有3条消息。
+2026-04-01 11:22:13,513 - agent - DEBUG - middleware.py:42 - [log_before_model]ToolMessage | 今天是：2026年04月01日 星期三
+2026-04-01 11:22:15,819 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：rag_summarize
+2026-04-01 11:22:15,819 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{'query': '江西 春季 一日游 推荐'}
+2026-04-01 11:22:20,291 - agent - INFO - middleware.py:24 - [tool monitor]工具rag_summarize调用成功
+2026-04-01 11:22:20,291 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有5条消息。
+2026-04-01 11:22:20,291 - agent - DEBUG - middleware.py:42 - [log_before_model]ToolMessage | 江西春季一日游推荐武功山国家级风景名胜区。位于萍乡市，以高山草甸著称，适合登山、摄影和露营，春季（5-9月）满山绿草，适宜游览。庐山风景名胜区主要适合夏冬季节，春季非其推荐时段。
+2026-04-01 11:22:22,603 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：get_weather
+2026-04-01 11:22:22,603 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{'city': '萍乡市'}
+2026-04-01 11:22:24,629 - agent - INFO - middleware.py:24 - [tool monitor]工具get_weather调用成功
+2026-04-01 11:22:24,631 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有7条消息。
+2026-04-01 11:22:24,631 - agent - DEBUG - middleware.py:42 - [log_before_model]ToolMessage | 【江西省萍乡市出行天气参考】
+数据发布时间：2026-04-01 11:03:31
+- 2026-04-01: 晴, 温度 13℃ ~ 24℃
+- 2026-04-02: 中雨, 温度 15℃ ~ 17℃
+- 2026-04-03: 中雨, 温度 12℃ ~ 21℃
+2026-04-01 11:39:07,395 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有1条消息。
+2026-04-01 11:39:07,395 - agent - DEBUG - middleware.py:42 - [log_before_model]HumanMessage | 明天去哪里玩
+2026-04-01 11:39:10,047 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：get_current_month
+2026-04-01 11:39:10,047 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{}
+2026-04-01 11:39:10,048 - agent - INFO - middleware.py:24 - [tool monitor]工具get_current_month调用成功
+2026-04-01 11:39:10,048 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：get_user_location
+2026-04-01 11:39:10,048 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{}
+2026-04-01 11:39:10,049 - agent - INFO - middleware.py:24 - [tool monitor]工具get_user_location调用成功
+2026-04-01 11:39:10,050 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有4条消息。
+2026-04-01 11:39:10,050 - agent - DEBUG - middleware.py:42 - [log_before_model]ToolMessage | 上饶
+2026-04-01 11:39:13,089 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：rag_summarize
+2026-04-01 11:39:13,089 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{'query': '上饶及周边适合春季游玩的景点'}
+2026-04-01 11:39:18,188 - agent - INFO - middleware.py:24 - [tool monitor]工具rag_summarize调用成功
+2026-04-01 11:39:18,189 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有6条消息。
+2026-04-01 11:39:18,189 - agent - DEBUG - middleware.py:42 - [log_before_model]ToolMessage | 上饶及周边适合春季游玩的景点包括：位于萍乡的武功山国家级风景名胜区，以高山草甸著称，春季适宜登山、露营和摄影；南昌的滕王阁，属低强度游览景点，四季皆宜，春季可欣赏赣江景色与历史名楼。庐山风景名胜区主要适合夏冬季节，春季非其推荐时段。
+2026-04-01 11:39:22,146 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：get_weather
+2026-04-01 11:39:22,146 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{'city': '萍乡'}
+2026-04-01 11:39:22,146 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：get_weather
+2026-04-01 11:39:22,147 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{'city': '南昌'}
+2026-04-01 11:39:24,519 - agent - INFO - middleware.py:24 - [tool monitor]工具get_weather调用成功
+2026-04-01 11:39:24,521 - agent - INFO - middleware.py:24 - [tool monitor]工具get_weather调用成功
+2026-04-01 11:39:24,521 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有9条消息。
+2026-04-01 11:39:24,521 - agent - DEBUG - middleware.py:42 - [log_before_model]ToolMessage | 【江西省南昌市出行天气参考】
+数据发布时间：2026-04-01 11:38:06
+- 2026-04-01: 晴, 温度 11℃ ~ 22℃
+- 2026-04-02: 中雨, 温度 13℃ ~ 18℃
+- 2026-04-03: 中雨, 温度 13℃ ~ 19℃
+2026-04-01 11:44:31,766 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有1条消息。
+2026-04-01 11:44:31,767 - agent - DEBUG - middleware.py:42 - [log_before_model]HumanMessage | 后天去哪里玩比较好
+2026-04-01 11:44:33,997 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：get_current_month
+2026-04-01 11:44:33,997 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{}
+2026-04-01 11:44:33,998 - agent - INFO - middleware.py:24 - [tool monitor]工具get_current_month调用成功
+2026-04-01 11:44:33,999 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有3条消息。
+2026-04-01 11:44:33,999 - agent - DEBUG - middleware.py:42 - [log_before_model]ToolMessage | 今天是：2026年04月01日 星期三
+2026-04-01 11:44:36,454 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：rag_summarize
+2026-04-01 11:44:36,455 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{'query': '江西热门景点推荐'}
+2026-04-01 11:44:42,606 - agent - INFO - middleware.py:24 - [tool monitor]工具rag_summarize调用成功
+2026-04-01 11:44:42,606 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有5条消息。
+2026-04-01 11:44:42,609 - agent - DEBUG - middleware.py:42 - [log_before_model]ToolMessage | 江西热门景点推荐包括：  
+1. 庐山风景名胜区（九江）：以“雄、奇、险、秀”著称，是避暑胜地，夏季凉爽，冬季可观雾凇雪景，适合中强度游览。  
+2. 滕王阁（南昌）：江南三大名楼之一，因《滕王阁序》闻名，四季皆宜游览，可登阁观赣江日落、夜游赏灯光实景演出，还能通过背诵《滕王阁序》免门票。
+2026-04-01 11:44:46,401 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：get_weather
+2026-04-01 11:44:46,401 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{'city': '九江'}
+2026-04-01 11:44:46,401 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：get_weather
+2026-04-01 11:44:46,401 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{'city': '南昌'}
+2026-04-01 11:44:48,547 - agent - INFO - middleware.py:24 - [tool monitor]工具get_weather调用成功
+2026-04-01 11:44:48,549 - agent - INFO - middleware.py:24 - [tool monitor]工具get_weather调用成功
+2026-04-01 11:44:48,551 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有8条消息。
+2026-04-01 11:44:48,551 - agent - DEBUG - middleware.py:42 - [log_before_model]ToolMessage | 【江西省南昌市出行天气参考】
+数据发布时间：2026-04-01 11:38:06
+- 2026-04-01: 晴, 温度 11℃ ~ 22℃
+- 2026-04-02: 中雨, 温度 13℃ ~ 18℃
+- 2026-04-03: 中雨, 温度 13℃ ~ 19℃
+2026-04-01 11:46:41,388 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有1条消息。
+2026-04-01 11:46:41,389 - agent - DEBUG - middleware.py:42 - [log_before_model]HumanMessage | 明天去哪里玩
+2026-04-01 11:46:44,451 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：get_current_month
+2026-04-01 11:46:44,452 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{}
+2026-04-01 11:46:44,453 - agent - INFO - middleware.py:24 - [tool monitor]工具get_current_month调用成功
+2026-04-01 11:46:44,455 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有3条消息。
+2026-04-01 11:46:44,456 - agent - DEBUG - middleware.py:42 - [log_before_model]ToolMessage | 今天是：2026年04月01日 星期三
+2026-04-01 11:46:48,495 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：rag_summarize
+2026-04-01 11:46:48,495 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{'query': '江西 春季 一日游 推荐'}
+2026-04-01 11:46:55,199 - agent - INFO - middleware.py:24 - [tool monitor]工具rag_summarize调用成功
+2026-04-01 11:46:55,199 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有5条消息。
+2026-04-01 11:46:55,199 - agent - DEBUG - middleware.py:42 - [log_before_model]ToolMessage | 江西春季一日游推荐武功山国家级风景名胜区。位于萍乡市，以高山草甸著称，适合登山、摄影和露营，春季满山绿草，适宜游览。庐山风景名胜区主要适合夏季避暑和冬季赏雪，春季非其推荐季节。
+2026-04-01 11:46:57,466 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：get_weather
+2026-04-01 11:46:57,466 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{'city': '萍乡市'}
+2026-04-01 11:46:59,339 - agent - INFO - middleware.py:24 - [tool monitor]工具get_weather调用成功
+2026-04-01 11:46:59,341 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有7条消息。
+2026-04-01 11:46:59,341 - agent - DEBUG - middleware.py:42 - [log_before_model]ToolMessage | 【江西省萍乡市出行天气参考】
+数据发布时间：2026-04-01 11:38:02
+- 2026-04-01: 晴, 温度 13℃ ~ 24℃
+- 2026-04-02: 中雨, 温度 15℃ ~ 17℃
+- 2026-04-03: 中雨, 温度 12℃ ~ 21℃
+2026-04-01 11:58:15,079 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有1条消息。
+2026-04-01 11:58:15,079 - agent - DEBUG - middleware.py:42 - [log_before_model]HumanMessage | 明天去哪里玩
+2026-04-01 11:58:18,850 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：get_current_month
+2026-04-01 11:58:18,850 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{}
+2026-04-01 11:58:18,850 - agent - INFO - middleware.py:24 - [tool monitor]工具get_current_month调用成功
+2026-04-01 11:58:18,850 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有3条消息。
+2026-04-01 11:58:18,850 - agent - DEBUG - middleware.py:42 - [log_before_model]ToolMessage | 今天是：2026年04月01日 星期三
+2026-04-01 11:58:22,438 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：rag_summarize
+2026-04-01 11:58:22,438 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{'query': '江西 春季 一日游 推荐'}
+2026-04-01 11:58:27,557 - agent - INFO - middleware.py:24 - [tool monitor]工具rag_summarize调用成功
+2026-04-01 11:58:27,558 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有5条消息。
+2026-04-01 11:58:27,559 - agent - DEBUG - middleware.py:42 - [log_before_model]ToolMessage | 江西春季一日游推荐武功山国家级风景名胜区（萍乡），以高山草甸著称，适合登山、摄影和露营，春季满山绿草，气候适宜。庐山风景名胜区（九江）虽以夏季避暑和冬季赏雪为主，但其春季亦可游览，不过参考资料中未明确强调其春季特色。
+2026-04-01 11:58:30,384 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：get_weather
+2026-04-01 11:58:30,385 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{'city': '萍乡'}
+2026-04-01 11:58:32,768 - agent - INFO - middleware.py:24 - [tool monitor]工具get_weather调用成功
+2026-04-01 11:58:32,769 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有7条消息。
+2026-04-01 11:58:32,770 - agent - DEBUG - middleware.py:42 - [log_before_model]ToolMessage | 【江西省萍乡市出行天气参考】
+数据发布时间：2026-04-01 11:38:02
+- 2026-04-01: 晴, 温度 13℃ ~ 24℃
+- 2026-04-02: 中雨, 温度 15℃ ~ 17℃
+- 2026-04-03: 中雨, 温度 12℃ ~ 21℃
+2026-04-01 11:58:35,029 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：get_weather
+2026-04-01 11:58:35,029 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{'city': '九江'}
+2026-04-01 11:58:36,966 - agent - INFO - middleware.py:24 - [tool monitor]工具get_weather调用成功
+2026-04-01 11:58:36,967 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有9条消息。
+2026-04-01 11:58:36,967 - agent - DEBUG - middleware.py:42 - [log_before_model]ToolMessage | 【江西省九江市出行天气参考】
+数据发布时间：2026-04-01 11:38:04
+- 2026-04-01: 晴, 温度 11℃ ~ 22℃
+- 2026-04-02: 小雨, 温度 14℃ ~ 20℃
+- 2026-04-03: 小雨, 温度 13℃ ~ 19℃
+2026-04-01 11:58:40,118 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：rag_summarize
+2026-04-01 11:58:40,118 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{'query': '江西 室内 一日游 推荐 雨天'}
+2026-04-01 11:58:44,984 - agent - INFO - middleware.py:24 - [tool monitor]工具rag_summarize调用成功
+2026-04-01 11:58:44,985 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有11条消息。
+2026-04-01 11:58:44,985 - agent - DEBUG - middleware.py:42 - [log_before_model]ToolMessage | 雨天推荐前往南昌滕王阁，属低强度室内游览，可欣赏历史名胜与赣江夜景，晚间有《寻梦滕王阁》光影实景演出；另可尝试在景区门口背诵《滕王阁序》免门票。
+2026-04-01 11:58:48,403 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：get_weather
+2026-04-01 11:58:48,403 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{'city': '南昌'}
+2026-04-01 11:58:50,420 - agent - INFO - middleware.py:24 - [tool monitor]工具get_weather调用成功
+2026-04-01 11:58:50,422 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有13条消息。
+2026-04-01 11:58:50,422 - agent - DEBUG - middleware.py:42 - [log_before_model]ToolMessage | 【江西省南昌市出行天气参考】
+数据发布时间：2026-04-01 11:38:06
+- 2026-04-01: 晴, 温度 11℃ ~ 22℃
+- 2026-04-02: 中雨, 温度 13℃ ~ 18℃
+- 2026-04-03: 中雨, 温度 13℃ ~ 19℃
+2026-04-01 12:00:34,089 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有1条消息。
+2026-04-01 12:00:34,090 - agent - DEBUG - middleware.py:42 - [log_before_model]HumanMessage | 我服了
+2026-04-01 12:05:57,483 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有1条消息。
+2026-04-01 12:05:57,484 - agent - DEBUG - middleware.py:42 - [log_before_model]HumanMessage | 明天星期几
+2026-04-01 12:06:00,119 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：get_current_month
+2026-04-01 12:06:00,120 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{}
+2026-04-01 12:06:00,120 - agent - INFO - middleware.py:24 - [tool monitor]工具get_current_month调用成功
+2026-04-01 12:06:00,122 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有3条消息。
+2026-04-01 12:06:00,122 - agent - DEBUG - middleware.py:42 - [log_before_model]ToolMessage | 今天是：2026年04月01日 星期三
+2026-04-01 12:14:10,296 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有1条消息。
+2026-04-01 12:14:10,296 - agent - DEBUG - middleware.py:42 - [log_before_model]HumanMessage | 明天星期几
+2026-04-01 12:14:13,166 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：get_current_month
+2026-04-01 12:14:13,166 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{}
+2026-04-01 12:14:13,167 - agent - INFO - middleware.py:24 - [tool monitor]工具get_current_month调用成功
+2026-04-01 12:14:13,168 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有3条消息。
+2026-04-01 12:14:13,169 - agent - DEBUG - middleware.py:42 - [log_before_model]ToolMessage | 今天是：2026年04月01日 星期三
+2026-04-01 12:15:09,471 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有1条消息。
+2026-04-01 12:15:09,471 - agent - DEBUG - middleware.py:42 - [log_before_model]HumanMessage | 后天星期几
+2026-04-01 12:15:11,519 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：get_current_month
+2026-04-01 12:15:11,519 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{}
+2026-04-01 12:15:11,520 - agent - INFO - middleware.py:24 - [tool monitor]工具get_current_month调用成功
+2026-04-01 12:15:11,521 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有3条消息。
+2026-04-01 12:15:11,522 - agent - DEBUG - middleware.py:42 - [log_before_model]ToolMessage | 今天是：2026年04月01日 星期三
+2026-04-01 12:21:06,579 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有1条消息。
+2026-04-01 12:21:06,580 - agent - DEBUG - middleware.py:42 - [log_before_model]HumanMessage | 明天星期几
+2026-04-01 12:21:16,256 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：get_current_month
+2026-04-01 12:21:16,256 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{}
+2026-04-01 12:21:16,257 - agent - INFO - middleware.py:24 - [tool monitor]工具get_current_month调用成功
+2026-04-01 12:21:16,258 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有3条消息。
+2026-04-01 12:21:16,258 - agent - DEBUG - middleware.py:42 - [log_before_model]ToolMessage | 今天是：2026年04月01日 星期三
+2026-04-01 12:22:39,609 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有1条消息。
+2026-04-01 12:22:39,609 - agent - DEBUG - middleware.py:42 - [log_before_model]HumanMessage | 111
+2026-04-01 12:23:31,295 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有1条消息。
+2026-04-01 12:23:31,295 - agent - DEBUG - middleware.py:42 - [log_before_model]HumanMessage | 明天去哪里玩
+2026-04-01 12:23:34,318 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：get_current_month
+2026-04-01 12:23:34,319 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{}
+2026-04-01 12:23:34,320 - agent - INFO - middleware.py:24 - [tool monitor]工具get_current_month调用成功
+2026-04-01 12:23:34,322 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有3条消息。
+2026-04-01 12:23:34,322 - agent - DEBUG - middleware.py:42 - [log_before_model]ToolMessage | 今天是：2026年04月01日 星期三
+2026-04-01 12:23:44,745 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：rag_summarize
+2026-04-01 12:23:44,745 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{'query': '江西 春季 一日游 推荐'}
+2026-04-01 12:23:52,295 - agent - INFO - middleware.py:24 - [tool monitor]工具rag_summarize调用成功
+2026-04-01 12:23:52,296 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有5条消息。
+2026-04-01 12:23:52,297 - agent - DEBUG - middleware.py:42 - [log_before_model]ToolMessage | 江西春季一日游推荐武功山国家级风景名胜区。该景区位于萍乡市，以高山草甸著称，适合登山、摄影和露营，春季（5-9月）满山绿草，适宜游览。庐山风景名胜区虽为知名景点，但其适合季节为夏、冬季，春季非最佳游览时段。
+2026-04-01 12:24:12,986 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有1条消息。
+2026-04-01 12:24:12,986 - agent - DEBUG - middleware.py:42 - [log_before_model]HumanMessage | 明天去哪里玩
+2026-04-01 12:24:15,461 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：get_current_month
+2026-04-01 12:24:15,461 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{}
+2026-04-01 12:24:15,462 - agent - INFO - middleware.py:24 - [tool monitor]工具get_current_month调用成功
+2026-04-01 12:24:15,463 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有3条消息。
+2026-04-01 12:24:15,464 - agent - DEBUG - middleware.py:42 - [log_before_model]ToolMessage | 今天是：2026年04月01日 星期三
+2026-04-01 12:24:18,343 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：rag_summarize
+2026-04-01 12:24:18,343 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{'query': '江西 春季 一日游 推荐'}
+2026-04-01 12:24:23,112 - agent - INFO - middleware.py:24 - [tool monitor]工具rag_summarize调用成功
+2026-04-01 12:24:23,113 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有5条消息。
+2026-04-01 12:24:23,114 - agent - DEBUG - middleware.py:42 - [log_before_model]ToolMessage | 江西春季一日游推荐武功山国家级风景名胜区。武功山位于萍乡市，以高山草甸著称，适合春季登山、摄影和露营，属高强度活动。庐山风景名胜区虽为中强度，但其资料中标注的适合季节为夏、冬，春季未被明确推荐。
+2026-04-01 12:24:25,071 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：get_weather
+2026-04-01 12:24:25,071 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{'city': '萍乡市'}
+2026-04-01 12:24:26,825 - agent - INFO - middleware.py:24 - [tool monitor]工具get_weather调用成功
+2026-04-01 12:24:26,825 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有7条消息。
+2026-04-01 12:24:26,825 - agent - DEBUG - middleware.py:42 - [log_before_model]ToolMessage | 【江西省萍乡市出行天气参考】
+数据发布时间：2026-04-01 12:09:42
+- 2026-04-01: 晴, 温度 13℃ ~ 24℃
+- 2026-04-02: 中雨, 温度 15℃ ~ 17℃
+- 2026-04-03: 中雨, 温度 12℃ ~ 21℃
+2026-04-01 12:28:45,277 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有1条消息。
+2026-04-01 12:28:45,277 - agent - DEBUG - middleware.py:42 - [log_before_model]HumanMessage | 明天去哪里玩
+2026-04-01 12:28:47,125 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：get_current_month
+2026-04-01 12:28:47,126 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{}
+2026-04-01 12:28:47,127 - agent - INFO - middleware.py:24 - [tool monitor]工具get_current_month调用成功
+2026-04-01 12:28:47,128 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有3条消息。
+2026-04-01 12:28:47,128 - agent - DEBUG - middleware.py:42 - [log_before_model]ToolMessage | 今天是：2026年04月01日 星期三
+2026-04-01 12:28:51,339 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：rag_summarize
+2026-04-01 12:28:51,339 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{'query': '江西 春季 一日游 推荐'}
+2026-04-01 12:28:57,852 - agent - INFO - middleware.py:24 - [tool monitor]工具rag_summarize调用成功
+2026-04-01 12:28:57,852 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有5条消息。
+2026-04-01 12:28:57,852 - agent - DEBUG - middleware.py:42 - [log_before_model]ToolMessage | 江西春季一日游推荐武功山国家级风景名胜区。武功山位于萍乡市，以高山草甸著称，适合春季登山、摄影和露营，春季满山绿草，气候适宜。庐山风景名胜区虽为知名景点，但其适合季节为夏、冬季，春季非最佳游览时段。
+2026-04-01 12:29:00,129 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：get_weather
+2026-04-01 12:29:00,129 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{'city': '萍乡市'}
+2026-04-01 12:29:02,129 - agent - INFO - middleware.py:24 - [tool monitor]工具get_weather调用成功
+2026-04-01 12:29:02,131 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有7条消息。
+2026-04-01 12:29:02,131 - agent - DEBUG - middleware.py:42 - [log_before_model]ToolMessage | 【江西省萍乡市出行天气参考】
+数据发布时间：2026-04-01 12:09:42
+- 2026-04-01: 晴, 温度 13℃ ~ 24℃
+- 2026-04-02: 中雨, 温度 15℃ ~ 17℃
+- 2026-04-03: 中雨, 温度 12℃ ~ 21℃
+2026-04-01 12:35:25,287 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有1条消息。
+2026-04-01 12:35:25,288 - agent - DEBUG - middleware.py:42 - [log_before_model]HumanMessage | 明天去哪里玩
+2026-04-01 12:35:27,943 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：get_current_month
+2026-04-01 12:35:27,943 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{}
+2026-04-01 12:35:27,943 - agent - INFO - middleware.py:24 - [tool monitor]工具get_current_month调用成功
+2026-04-01 12:35:27,943 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有3条消息。
+2026-04-01 12:35:27,943 - agent - DEBUG - middleware.py:42 - [log_before_model]ToolMessage | 今天是：2026年04月01日 星期三
+2026-04-01 12:35:32,889 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：rag_summarize
+2026-04-01 12:35:32,889 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{'query': '江西 春季 低强度 一日游 推荐'}
+2026-04-01 12:35:36,564 - agent - INFO - middleware.py:24 - [tool monitor]工具rag_summarize调用成功
+2026-04-01 12:35:36,566 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有5条消息。
+2026-04-01 12:35:36,566 - agent - DEBUG - middleware.py:42 - [log_before_model]ToolMessage | 根据参考资料，江西春季适合低强度一日游的推荐景点未明确提及。武功山虽适合春季游览，但强度为高强度；庐山强度为中强度，且主要推荐季节为夏、冬季。
+2026-04-01 12:35:39,412 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：rag_summarize
+2026-04-01 12:35:39,412 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{'query': '江西 南昌 滕王阁'}
+2026-04-01 12:35:47,405 - agent - INFO - middleware.py:24 - [tool monitor]工具rag_summarize调用成功
+2026-04-01 12:35:47,405 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有7条消息。
+2026-04-01 12:35:47,405 - agent - DEBUG - middleware.py:42 - [log_before_model]ToolMessage | 滕王阁位于江西南昌赣江边，与黄鹤楼、岳阳楼并称“江南三大名楼”，因王勃《滕王阁序》中的名句“落霞与孤鹜齐飞，秋水共长天一色”而闻名。景区适合四季游览，强度低。建议下午5点左右登阁观赏赣江日落与城市景观，晚间可观看《寻梦滕王阁》实景光影秀。游客在景区门口完整背诵《滕王阁序》可免门票，也可选择赣江夜游从江面欣赏夜景。
+2026-04-01 12:35:50,126 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：get_weather
+2026-04-01 12:35:50,126 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{'city': '南昌'}
+2026-04-01 12:35:51,886 - agent - INFO - middleware.py:24 - [tool monitor]工具get_weather调用成功
+2026-04-01 12:35:51,888 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有9条消息。
+2026-04-01 12:35:51,888 - agent - DEBUG - middleware.py:42 - [log_before_model]ToolMessage | 【江西省南昌市出行天气参考】
+数据发布时间：2026-04-01 12:33:55
+- 2026-04-01: 晴, 温度 11℃ ~ 22℃
+- 2026-04-02: 中雨, 温度 13℃ ~ 18℃
+- 2026-04-03: 中雨, 温度 13℃ ~ 19℃
+2026-04-01 12:35:54,334 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：rag_summarize
+2026-04-01 12:35:54,335 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{'query': '江西 室内 景点 南昌'}
+2026-04-01 12:35:58,029 - agent - INFO - middleware.py:24 - [tool monitor]工具rag_summarize调用成功
+2026-04-01 12:35:58,030 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有11条消息。
+2026-04-01 12:35:58,031 - agent - DEBUG - middleware.py:42 - [log_before_model]ToolMessage | 南昌的滕王阁是位于赣江边的著名历史名胜，属低强度室内景点，四季皆宜游览，因王勃《滕王阁序》而闻名。
+2026-04-01 12:36:00,371 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：rag_summarize
+2026-04-01 12:36:00,371 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{'query': '江西省博物馆'}
+2026-04-01 12:36:04,545 - agent - INFO - middleware.py:24 - [tool monitor]工具rag_summarize调用成功
+2026-04-01 12:36:04,545 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有13条消息。
+2026-04-01 12:36:04,545 - agent - DEBUG - middleware.py:42 - [log_before_model]ToolMessage | 参考资料中未提及江西省博物馆的相关信息。
+2026-04-01 17:34:58,324 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有1条消息。
+2026-04-01 17:34:58,324 - agent - DEBUG - middleware.py:42 - [log_before_model]HumanMessage | 星期天去哪里玩
+2026-04-01 17:35:01,416 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：get_current_month
+2026-04-01 17:35:01,416 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{}
+2026-04-01 17:35:01,417 - agent - INFO - middleware.py:24 - [tool monitor]工具get_current_month调用成功
+2026-04-01 17:35:01,418 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有3条消息。
+2026-04-01 17:35:01,418 - agent - DEBUG - middleware.py:42 - [log_before_model]ToolMessage | 今天是：2026年04月01日 星期三
+2026-04-01 17:35:04,063 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：rag_summarize
+2026-04-01 17:35:04,063 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{'query': '江西 春季 周边游 推荐'}
+2026-04-01 17:35:08,663 - agent - INFO - middleware.py:24 - [tool monitor]工具rag_summarize调用成功
+2026-04-01 17:35:08,665 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有5条消息。
+2026-04-01 17:35:08,665 - agent - DEBUG - middleware.py:42 - [log_before_model]ToolMessage | 江西春季周边游推荐：武功山国家级风景名胜区（萍乡），适合春季登山、露营、摄影，以高山草甸著称；庐山风景名胜区（九江）主要适合夏冬季节，春季未被列为推荐时段。
+2026-04-01 17:35:10,564 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：get_weather
+2026-04-01 17:35:10,564 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{'city': '萍乡'}
+2026-04-01 17:35:12,574 - agent - INFO - middleware.py:24 - [tool monitor]工具get_weather调用成功
+2026-04-01 17:35:12,575 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有7条消息。
+2026-04-01 17:35:12,575 - agent - DEBUG - middleware.py:42 - [log_before_model]ToolMessage | 【江西省萍乡市出行天气参考】
+数据发布时间：2026-04-01 17:03:31
+- 2026-04-01: 多云, 温度 12℃ ~ 24℃
+- 2026-04-02: 中雨, 温度 14℃ ~ 16℃
+- 2026-04-03: 中雨, 温度 11℃ ~ 21℃
+2026-04-01 17:35:14,744 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：get_weather
+2026-04-01 17:35:14,744 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{'city': '九江'}
+2026-04-01 17:35:16,688 - agent - INFO - middleware.py:24 - [tool monitor]工具get_weather调用成功
+2026-04-01 17:35:16,689 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有9条消息。
+2026-04-01 17:35:16,690 - agent - DEBUG - middleware.py:42 - [log_before_model]ToolMessage | 【江西省九江市出行天气参考】
+数据发布时间：2026-04-01 17:03:31
+- 2026-04-01: 晴, 温度 11℃ ~ 23℃
+- 2026-04-02: 小雨, 温度 14℃ ~ 20℃
+- 2026-04-03: 小雨, 温度 13℃ ~ 19℃
+2026-04-01 17:35:19,356 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：rag_summarize
+2026-04-01 17:35:19,356 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{'query': '江西 室内 景点 推荐 春季'}
+2026-04-01 17:35:24,119 - agent - INFO - middleware.py:24 - [tool monitor]工具rag_summarize调用成功
+2026-04-01 17:35:24,121 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有11条消息。
+2026-04-01 17:35:24,121 - agent - DEBUG - middleware.py:42 - [log_before_model]ToolMessage | 江西春季推荐的室内景点包括：景德镇古窑民俗博览区（适合全年，含陶瓷手工艺展示）和南昌滕王阁（适合全年，为江南三大名楼之一）。庐山风景名胜区主要适合夏冬两季，不推荐春季室内游览。
+2026-04-01 17:35:26,728 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：get_weather
+2026-04-01 17:35:26,728 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{'city': '景德镇'}
+2026-04-01 17:35:28,632 - agent - INFO - middleware.py:24 - [tool monitor]工具get_weather调用成功
+2026-04-01 17:35:28,634 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有13条消息。
+2026-04-01 17:35:28,634 - agent - DEBUG - middleware.py:42 - [log_before_model]ToolMessage | 【江西省景德镇市出行天气参考】
+数据发布时间：2026-04-01 17:03:31
+- 2026-04-01: 多云, 温度 11℃ ~ 22℃
+- 2026-04-02: 阵雨, 温度 13℃ ~ 23℃
+- 2026-04-03: 大雨, 温度 13℃ ~ 17℃
+2026-04-01 17:35:30,866 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：get_weather
+2026-04-01 17:35:30,867 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{'city': '南昌'}
+2026-04-01 17:35:32,725 - agent - INFO - middleware.py:24 - [tool monitor]工具get_weather调用成功
+2026-04-01 17:35:32,726 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有15条消息。
+2026-04-01 17:35:32,726 - agent - DEBUG - middleware.py:42 - [log_before_model]ToolMessage | 【江西省南昌市出行天气参考】
+数据发布时间：2026-04-01 17:03:32
+- 2026-04-01: 晴, 温度 11℃ ~ 21℃
+- 2026-04-02: 中雨, 温度 13℃ ~ 18℃
+- 2026-04-03: 大雨, 温度 13℃ ~ 19℃
+2026-04-01 18:03:28,326 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有1条消息。
+2026-04-01 18:03:28,326 - agent - DEBUG - middleware.py:42 - [log_before_model]HumanMessage | 这个星期六去哪里玩比较好
+2026-04-01 18:03:31,788 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：get_current_month
+2026-04-01 18:03:31,788 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{}
+2026-04-01 18:03:31,789 - agent - INFO - middleware.py:24 - [tool monitor]工具get_current_month调用成功
+2026-04-01 18:03:31,790 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有3条消息。
+2026-04-01 18:03:31,790 - agent - DEBUG - middleware.py:42 - [log_before_model]ToolMessage | 今天是：2026年04月01日 星期三
+2026-04-01 18:09:13,937 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有1条消息。
+2026-04-01 18:09:13,937 - agent - DEBUG - middleware.py:42 - [log_before_model]HumanMessage | 江西有哪些不累的避暑胜地？
+2026-04-01 18:09:19,758 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有1条消息。
+2026-04-01 18:09:19,758 - agent - DEBUG - middleware.py:42 - [log_before_model]HumanMessage | 婺源现在油菜花开了吗？
+2026-04-01 18:09:23,263 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：get_current_month
+2026-04-01 18:09:23,263 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{}
+2026-04-01 18:09:23,263 - agent - INFO - middleware.py:24 - [tool monitor]工具get_current_month调用成功
+2026-04-01 18:09:23,263 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：rag_summarize
+2026-04-01 18:09:23,263 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{'query': '婺源油菜花最佳观赏期'}
+2026-04-01 18:09:29,085 - agent - INFO - middleware.py:24 - [tool monitor]工具rag_summarize调用成功
+2026-04-01 18:09:29,085 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有4条消息。
+2026-04-01 18:09:29,085 - agent - DEBUG - middleware.py:42 - [log_before_model]ToolMessage | 参考资料中未提及婺源油菜花的最佳观赏期。
+2026-04-01 18:09:31,760 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：rag_summarize
+2026-04-01 18:09:31,760 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{'query': '婺源 油菜花 观赏季节 月份'}
+2026-04-01 18:09:35,741 - agent - INFO - middleware.py:24 - [tool monitor]工具rag_summarize调用成功
+2026-04-01 18:09:35,744 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有6条消息。
+2026-04-01 18:09:35,744 - agent - DEBUG - middleware.py:42 - [log_before_model]ToolMessage | 参考资料中未提及婺源油菜花的观赏季节或相关月份信息。
+2026-04-01 18:09:38,011 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：rag_summarize
+2026-04-01 18:09:38,011 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{'query': '婺源旅游 油菜花'}
+2026-04-01 18:09:41,150 - agent - INFO - middleware.py:24 - [tool monitor]工具rag_summarize调用成功
+2026-04-01 18:09:41,152 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有8条消息。
+2026-04-01 18:09:41,152 - agent - DEBUG - middleware.py:42 - [log_before_model]ToolMessage | 参考资料中未提及婺源旅游或油菜花相关信息。
+2026-04-01 18:09:43,768 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：get_weather
+2026-04-01 18:09:43,768 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{'city': '婺源'}
+2026-04-01 18:09:45,954 - agent - INFO - middleware.py:24 - [tool monitor]工具get_weather调用成功
+2026-04-01 18:09:45,956 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有10条消息。
+2026-04-01 18:09:45,956 - agent - DEBUG - middleware.py:42 - [log_before_model]ToolMessage | 【江西省上饶市婺源县出行天气参考】
+数据发布时间：2026-04-01 18:08:06
+- 2026-04-01: 多云, 温度 10℃ ~ 22℃
+- 2026-04-02: 小雨, 温度 13℃ ~ 24℃
+- 2026-04-03: 大雨, 温度 11℃ ~ 16℃
+2026-04-01 18:15:47,441 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有1条消息。
+2026-04-01 18:15:47,441 - agent - DEBUG - middleware.py:42 - [log_before_model]HumanMessage | 推荐一个南昌适合看日落的地方
+2026-04-01 18:15:50,793 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：get_current_month
+2026-04-01 18:15:50,793 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{}
+2026-04-01 18:15:50,794 - agent - INFO - middleware.py:24 - [tool monitor]工具get_current_month调用成功
+2026-04-01 18:15:50,794 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：rag_summarize
+2026-04-01 18:15:50,795 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{'query': '南昌 日落 观赏地'}
+2026-04-01 18:16:00,905 - agent - INFO - middleware.py:24 - [tool monitor]工具rag_summarize调用成功
+2026-04-01 18:16:00,905 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有4条消息。
+2026-04-01 18:16:00,905 - agent - DEBUG - middleware.py:42 - [log_before_model]ToolMessage | 南昌观赏日落的推荐地点是滕王阁。建议下午5点左右登阁，可欣赏赣江日落与两岸现代新城交汇的景色。
+2026-04-01 18:16:07,738 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：get_weather
+2026-04-01 18:16:07,738 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{'city': '南昌'}
+2026-04-01 18:16:17,198 - agent - INFO - middleware.py:24 - [tool monitor]工具get_weather调用成功
+2026-04-01 18:16:17,199 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有6条消息。
+2026-04-01 18:16:17,199 - agent - DEBUG - middleware.py:42 - [log_before_model]ToolMessage | 天气服务调用失败: HTTPSConnectionPool(host='restapi.amap.com', port=443): Read timed out. (read timeout=5)
+2026-04-01 18:16:52,814 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有1条消息。
+2026-04-01 18:16:52,814 - agent - DEBUG - middleware.py:42 - [log_before_model]HumanMessage | 景德镇御窑厂怎么玩？
+2026-04-01 18:17:00,467 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：get_current_month
+2026-04-01 18:17:00,468 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{}
+2026-04-01 18:17:00,469 - agent - INFO - middleware.py:24 - [tool monitor]工具get_current_month调用成功
+2026-04-01 18:17:00,469 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：rag_summarize
+2026-04-01 18:17:00,469 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{'query': '景德镇御窑厂'}
+2026-04-01 18:17:11,620 - agent - ERROR - middleware.py:31 - 工具rag_summarize调用失败，原因：HTTPSConnectionPool(host='dashscope.aliyuncs.com', port=443): Max retries exceeded with url: /api/v1/services/embeddings/text-embedding/text-embedding (Caused by ProxyError('Unable to connect to proxy', RemoteDisconnected('Remote end closed connection without response')))
+2026-04-01 18:18:02,446 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有1条消息。
+2026-04-01 18:18:02,446 - agent - DEBUG - middleware.py:42 - [log_before_model]HumanMessage | 江西有哪些不累的避暑胜地？
+2026-04-01 18:18:05,730 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：get_current_month
+2026-04-01 18:18:05,730 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{}
+2026-04-01 18:18:05,730 - agent - INFO - middleware.py:24 - [tool monitor]工具get_current_month调用成功
+2026-04-01 18:18:05,730 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：rag_summarize
+2026-04-01 18:18:05,730 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{'query': '江西避暑胜地 低强度'}
+2026-04-01 18:18:10,615 - agent - INFO - middleware.py:24 - [tool monitor]工具rag_summarize调用成功
+2026-04-01 18:18:10,616 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有4条消息。
+2026-04-01 18:18:10,616 - agent - DEBUG - middleware.py:42 - [log_before_model]ToolMessage | 江西低强度避暑胜地中，滕王阁位于南昌，属低强度游览地，适合夏季前往；庐山虽为著名避暑地，但强度为中等；武功山强度高，不符合低强度要求。
+2026-04-01 18:18:12,704 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：get_weather
+2026-04-01 18:18:12,704 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{'city': '南昌'}
+2026-04-01 18:18:14,535 - agent - INFO - middleware.py:24 - [tool monitor]工具get_weather调用成功
+2026-04-01 18:18:14,537 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有6条消息。
+2026-04-01 18:18:14,537 - agent - DEBUG - middleware.py:42 - [log_before_model]ToolMessage | 【江西省南昌市出行天气参考】
+数据发布时间：2026-04-01 18:08:03
+- 2026-04-01: 晴, 温度 11℃ ~ 21℃
+- 2026-04-02: 中雨, 温度 13℃ ~ 18℃
+- 2026-04-03: 大雨, 温度 13℃ ~ 19℃

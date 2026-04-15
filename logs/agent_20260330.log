@@ -1,0 +1,69 @@
+2026-03-30 14:42:42,518 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有1条消息。
+2026-03-30 14:42:42,519 - agent - DEBUG - middleware.py:42 - [log_before_model]HumanMessage | 这个周末我想去滕王阁玩怎么样
+2026-03-30 14:42:51,800 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：get_current_month
+2026-03-30 14:42:51,800 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{}
+2026-03-30 14:42:51,808 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：rag_summarize
+2026-03-30 14:42:51,808 - agent - INFO - middleware.py:24 - [tool monitor]工具get_current_month调用成功
+2026-03-30 14:42:51,808 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{'query': '滕王阁'}
+2026-03-30 14:43:02,456 - agent - INFO - middleware.py:24 - [tool monitor]工具rag_summarize调用成功
+2026-03-30 14:43:02,458 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有4条消息。
+2026-03-30 14:43:02,458 - agent - DEBUG - middleware.py:42 - [log_before_model]ToolMessage | 滕王阁位于江西南昌赣江边，与黄鹤楼、岳阳楼并称“江南三大名楼”，因王勃《滕王阁序》中的名句“落霞与孤鹜齐飞，秋水共长天一色”而闻名。适合春、夏、秋、冬四季游览，属低强度景点。建议下午5点左右登阁观赏赣江日落与城市景观，晚间可观看《寻梦滕王阁》实景光影秀。游客在景区门口完整背诵《滕王阁序》可免门票，也可乘游轮夜游赣江欣赏滕王阁夜景。
+2026-03-30 14:43:05,488 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：get_weather
+2026-03-30 14:43:05,488 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{'city': '南昌'}
+2026-03-30 14:43:07,350 - agent - INFO - middleware.py:24 - [tool monitor]工具get_weather调用成功
+2026-03-30 14:43:07,350 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有6条消息。
+2026-03-30 14:43:07,350 - agent - DEBUG - middleware.py:42 - [log_before_model]ToolMessage | 【江西省南昌市出行天气参考】
+数据发布时间：2026-03-30 14:34:01
+- 2026-03-30: 小雨, 温度 14℃ ~ 22℃
+- 2026-03-31: 中雨, 温度 9℃ ~ 15℃
+- 2026-04-01: 晴, 温度 11℃ ~ 22℃
+2026-03-30 15:03:01,888 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有1条消息。
+2026-03-30 15:03:01,888 - agent - DEBUG - middleware.py:42 - [log_before_model]HumanMessage | 星期五去庐山玩怎么样
+2026-03-30 15:03:06,254 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有1条消息。
+2026-03-30 15:03:06,254 - agent - DEBUG - middleware.py:42 - [log_before_model]HumanMessage | ？
+2026-03-30 15:03:06,613 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：get_current_month
+2026-03-30 15:03:06,613 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{}
+2026-03-30 15:03:06,614 - agent - INFO - middleware.py:24 - [tool monitor]工具get_current_month调用成功
+2026-03-30 15:03:06,614 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：rag_summarize
+2026-03-30 15:03:06,615 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{'query': '庐山 旅游信息'}
+2026-03-30 15:03:17,909 - agent - INFO - middleware.py:24 - [tool monitor]工具rag_summarize调用成功
+2026-03-30 15:03:17,910 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有4条消息。
+2026-03-30 15:03:17,910 - agent - DEBUG - middleware.py:42 - [log_before_model]ToolMessage | 庐山位于江西九江，以“雄、奇、险、秀”著称，是著名避暑胜地，夏季气温比山下低约10°C，冬季可赏雾凇和雪景。主要景点包括三叠泉瀑布（夏季水量最足）和牯岭镇（雪后如童话小镇）。推荐活动有观瀑（“不到三叠泉，不算庐山客”）和在牯岭镇散步、参观庐山恋电影院。适合季节为夏、冬，旅游强度为中强度。
+2026-03-30 15:03:23,202 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：get_weather
+2026-03-30 15:03:23,202 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{'city': '九江'}
+2026-03-30 15:03:27,833 - agent - INFO - middleware.py:24 - [tool monitor]工具get_weather调用成功
+2026-03-30 15:03:27,835 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有6条消息。
+2026-03-30 15:03:27,835 - agent - DEBUG - middleware.py:42 - [log_before_model]ToolMessage | 【江西省九江市出行天气参考】
+数据发布时间：2026-03-30 14:34:00
+- 2026-03-30: 小雨, 温度 12℃ ~ 20℃
+- 2026-03-31: 小雨, 温度 10℃ ~ 17℃
+- 2026-04-01: 晴, 温度 11℃ ~ 23℃
+2026-03-30 15:04:28,603 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有1条消息。
+2026-03-30 15:04:28,603 - agent - DEBUG - middleware.py:42 - [log_before_model]HumanMessage | 星期五去婺源玩怎么样
+2026-03-30 15:04:33,724 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：get_current_month
+2026-03-30 15:04:33,724 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{}
+2026-03-30 15:04:33,726 - agent - INFO - middleware.py:24 - [tool monitor]工具get_current_month调用成功
+2026-03-30 15:04:33,727 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：rag_summarize
+2026-03-30 15:04:33,727 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{'query': '婺源旅游攻略'}
+2026-03-30 15:04:43,041 - agent - INFO - middleware.py:24 - [tool monitor]工具rag_summarize调用成功
+2026-03-30 15:04:43,042 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有4条消息。
+2026-03-30 15:04:43,043 - agent - DEBUG - middleware.py:42 - [log_before_model]ToolMessage | 提供的参考资料中未包含关于婺源的旅游信息。
+2026-03-30 15:04:52,392 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：rag_summarize
+2026-03-30 15:04:52,392 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{'query': '婺源景点推荐'}
+2026-03-30 15:04:57,515 - agent - INFO - middleware.py:24 - [tool monitor]工具rag_summarize调用成功
+2026-03-30 15:04:57,515 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有6条消息。
+2026-03-30 15:04:57,515 - agent - DEBUG - middleware.py:42 - [log_before_model]ToolMessage | 参考资料中未包含婺源的景点信息。
+2026-03-30 15:05:00,826 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：rag_summarize
+2026-03-30 15:05:00,826 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{'query': '江西婺源'}
+2026-03-30 15:05:12,188 - agent - INFO - middleware.py:24 - [tool monitor]工具rag_summarize调用成功
+2026-03-30 15:05:12,189 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有8条消息。
+2026-03-30 15:05:12,190 - agent - DEBUG - middleware.py:42 - [log_before_model]ToolMessage | 参考资料中未包含关于江西婺源的信息。
+2026-03-30 15:05:26,366 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：get_weather
+2026-03-30 15:05:26,366 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{'city': '婺源'}
+2026-03-30 15:05:30,958 - agent - INFO - middleware.py:24 - [tool monitor]工具get_weather调用成功
+2026-03-30 15:05:30,958 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有10条消息。
+2026-03-30 15:05:30,958 - agent - DEBUG - middleware.py:42 - [log_before_model]ToolMessage | 【江西省上饶市婺源县出行天气参考】
+数据发布时间：2026-03-30 15:03:43
+- 2026-03-30: 中雨, 温度 14℃ ~ 21℃
+- 2026-03-31: 中雨, 温度 11℃ ~ 17℃
+- 2026-04-01: 多云, 温度 9℃ ~ 23℃

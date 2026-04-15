@@ -1,0 +1,24 @@
+2026-04-10 14:03:20,683 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有1条消息。
+2026-04-10 14:03:20,683 - agent - DEBUG - middleware.py:42 - [log_before_model]HumanMessage | 这周日去哪里玩比较好
+2026-04-10 14:03:25,859 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：get_current_month
+2026-04-10 14:03:25,859 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{}
+2026-04-10 14:03:25,865 - agent - INFO - middleware.py:24 - [tool monitor]工具get_current_month调用成功
+2026-04-10 14:03:25,869 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有3条消息。
+2026-04-10 14:03:25,869 - agent - DEBUG - middleware.py:42 - [log_before_model]ToolMessage | 今天是：2026年04月10日 星期五
+2026-04-10 14:03:29,592 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：rag_summarize
+2026-04-10 14:03:29,592 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{'query': '江西 周末游玩推荐'}
+2026-04-10 14:03:38,045 - agent - INFO - middleware.py:24 - [tool monitor]工具rag_summarize调用成功
+2026-04-10 14:03:38,048 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有5条消息。
+2026-04-10 14:03:38,048 - agent - DEBUG - middleware.py:42 - [log_before_model]ToolMessage | 江西周末游玩推荐：南昌滕王阁适合低强度游览，可登阁观赣江日落、欣赏《寻梦滕王阁》光影秀，或参与背诵《滕王阁序》免票活动，还可乘游轮夜游赣江；九江庐山风景名胜区为中强度行程，夏季避暑、冬季赏雾凇雪景皆宜，以云海、瀑布和“雄奇险秀”景观著称。
+2026-04-10 14:03:42,009 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：get_weather
+2026-04-10 14:03:42,010 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{'city': '南昌'}
+2026-04-10 14:03:42,015 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：get_weather
+2026-04-10 14:03:42,018 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{'city': '九江'}
+2026-04-10 14:03:46,035 - agent - INFO - middleware.py:24 - [tool monitor]工具get_weather调用成功
+2026-04-10 14:03:46,067 - agent - INFO - middleware.py:24 - [tool monitor]工具get_weather调用成功
+2026-04-10 14:03:46,070 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有8条消息。
+2026-04-10 14:03:46,070 - agent - DEBUG - middleware.py:42 - [log_before_model]ToolMessage | 【江西省九江市出行天气参考】
+数据发布时间：2026-04-10 13:38:05
+- 2026-04-10: 阴, 温度 18℃ ~ 25℃
+- 2026-04-11: 中雨, 温度 16℃ ~ 21℃
+- 2026-04-12: 阵雨, 温度 16℃ ~ 20℃

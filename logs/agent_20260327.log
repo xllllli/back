@@ -1,0 +1,395 @@
+2026-03-27 10:35:23,500 - agent - INFO - logger_handler.py:63 - 信息日志
+2026-03-27 10:35:23,501 - agent - ERROR - logger_handler.py:64 - 错误日志
+2026-03-27 10:35:23,501 - agent - WARNING - logger_handler.py:65 - 警告日志
+2026-03-27 10:35:23,501 - agent - DEBUG - logger_handler.py:66 - 调试日志
+2026-03-27 14:21:12,500 - agent - INFO - vector_store.py:81 - [加载知识库]d:\python\AI大模型RAG与智能体开发\Agent小项目\data\扫地机器人100问.pdf内容已经存在知识库内，跳过
+2026-03-27 14:21:12,502 - agent - INFO - vector_store.py:81 - [加载知识库]d:\python\AI大模型RAG与智能体开发\Agent小项目\data\扫地机器人100问2.txt内容已经存在知识库内，跳过
+2026-03-27 14:21:12,503 - agent - INFO - vector_store.py:81 - [加载知识库]d:\python\AI大模型RAG与智能体开发\Agent小项目\data\扫拖一体机器人100问.txt内容已经存在知识库内，跳过
+2026-03-27 14:21:12,504 - agent - INFO - vector_store.py:81 - [加载知识库]d:\python\AI大模型RAG与智能体开发\Agent小项目\data\故障排除.txt内容已经存在知识库内，跳过
+2026-03-27 14:21:12,505 - agent - INFO - vector_store.py:81 - [加载知识库]d:\python\AI大模型RAG与智能体开发\Agent小项目\data\维护保养.txt内容已经存在知识库内，跳过
+2026-03-27 14:21:12,506 - agent - INFO - vector_store.py:81 - [加载知识库]d:\python\AI大模型RAG与智能体开发\Agent小项目\data\选购指南.txt内容已经存在知识库内，跳过
+2026-03-27 15:30:52,317 - agent - ERROR - vector_store.py:106 - [加载知识库]d:\python\AI大模型RAG与智能体开发\Agent小项目\data\上饶-婺源篁岭.txt加载失败：HTTPSConnectionPool(host='dashscope.aliyuncs.com', port=443): Max retries exceeded with url: /api/v1/services/embeddings/text-embedding/text-embedding (Caused by ProxyError('Unable to connect to proxy', RemoteDisconnected('Remote end closed connection without response')))
+Traceback (most recent call last):
+  File "C:\Users\熊力\AppData\Local\Programs\Python\Python311\Lib\site-packages\urllib3\connectionpool.py", line 787, in urlopen
+    response = self._make_request(
+               ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\熊力\AppData\Local\Programs\Python\Python311\Lib\site-packages\urllib3\connectionpool.py", line 534, in _make_request
+    response = conn.getresponse()
+               ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\熊力\AppData\Local\Programs\Python\Python311\Lib\site-packages\urllib3\connection.py", line 571, in getresponse
+    httplib_response = super().getresponse()
+                       ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\熊力\AppData\Local\Programs\Python\Python311\Lib\http\client.py", line 1378, in getresponse
+    response.begin()
+  File "C:\Users\熊力\AppData\Local\Programs\Python\Python311\Lib\http\client.py", line 318, in begin
+    version, status, reason = self._read_status()
+                              ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\熊力\AppData\Local\Programs\Python\Python311\Lib\http\client.py", line 287, in _read_status
+    raise RemoteDisconnected("Remote end closed connection without"
+http.client.RemoteDisconnected: Remote end closed connection without response
+
+The above exception was the direct cause of the following exception:
+
+urllib3.exceptions.ProxyError: ('Unable to connect to proxy', RemoteDisconnected('Remote end closed connection without response'))
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\熊力\AppData\Local\Programs\Python\Python311\Lib\site-packages\requests\adapters.py", line 644, in send
+    resp = conn.urlopen(
+           ^^^^^^^^^^^^^
+  File "C:\Users\熊力\AppData\Local\Programs\Python\Python311\Lib\site-packages\urllib3\connectionpool.py", line 841, in urlopen
+    retries = retries.increment(
+              ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\熊力\AppData\Local\Programs\Python\Python311\Lib\site-packages\urllib3\util\retry.py", line 535, in increment
+    raise MaxRetryError(_pool, url, reason) from reason  # type: ignore[arg-type]
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+urllib3.exceptions.MaxRetryError: HTTPSConnectionPool(host='dashscope.aliyuncs.com', port=443): Max retries exceeded with url: /api/v1/services/embeddings/text-embedding/text-embedding (Caused by ProxyError('Unable to connect to proxy', RemoteDisconnected('Remote end closed connection without response')))
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "d:\python\AI大模型RAG与智能体开发\Agent小项目\rag\vector_store.py", line 98, in load_document
+    self.vector_store.add_documents(split_document)
+  File "C:\Users\熊力\AppData\Local\Programs\Python\Python311\Lib\site-packages\langchain_core\vectorstores\base.py", line 258, in add_documents
+    return self.add_texts(texts, metadatas, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\熊力\AppData\Local\Programs\Python\Python311\Lib\site-packages\langchain_chroma\vectorstores.py", line 627, in add_texts
+    embeddings = self._embedding_function.embed_documents(texts)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\熊力\AppData\Local\Programs\Python\Python311\Lib\site-packages\langchain_community\embeddings\dashscope.py", line 155, in embed_documents
+    embeddings = embed_with_retry(
+                 ^^^^^^^^^^^^^^^^^
+  File "C:\Users\熊力\AppData\Local\Programs\Python\Python311\Lib\site-packages\langchain_community\embeddings\dashscope.py", line 83, in embed_with_retry
+    return _embed_with_retry(**kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\熊力\AppData\Local\Programs\Python\Python311\Lib\site-packages\tenacity\__init__.py", line 331, in wrapped_f
+    return copy(f, *args, **kw)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\熊力\AppData\Local\Programs\Python\Python311\Lib\site-packages\tenacity\__init__.py", line 470, in __call__
+    do = self.iter(retry_state=retry_state)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\熊力\AppData\Local\Programs\Python\Python311\Lib\site-packages\tenacity\__init__.py", line 371, in iter
+    result = action(retry_state)
+             ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\熊力\AppData\Local\Programs\Python\Python311\Lib\site-packages\tenacity\__init__.py", line 393, in <lambda>
+    self._add_action_func(lambda rs: rs.outcome.result())
+                                     ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\熊力\AppData\Local\Programs\Python\Python311\Lib\concurrent\futures\_base.py", line 449, in result
+    return self.__get_result()
+           ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\熊力\AppData\Local\Programs\Python\Python311\Lib\concurrent\futures\_base.py", line 401, in __get_result
+    raise self._exception
+  File "C:\Users\熊力\AppData\Local\Programs\Python\Python311\Lib\site-packages\tenacity\__init__.py", line 473, in __call__
+    result = fn(*args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\熊力\AppData\Local\Programs\Python\Python311\Lib\site-packages\langchain_community\embeddings\dashscope.py", line 66, in _embed_with_retry
+    resp = embeddings.client.call(**kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\熊力\AppData\Local\Programs\Python\Python311\Lib\site-packages\dashscope\embeddings\text_embedding.py", line 52, in call
+    return super().call(
+           ^^^^^^^^^^^^^
+  File "C:\Users\熊力\AppData\Local\Programs\Python\Python311\Lib\site-packages\dashscope\client\base_api.py", line 515, in call
+    return request.call()
+           ^^^^^^^^^^^^^^
+  File "C:\Users\熊力\AppData\Local\Programs\Python\Python311\Lib\site-packages\dashscope\api_entities\http_request.py", line 143, in call
+    output = next(response)
+             ^^^^^^^^^^^^^^
+  File "C:\Users\熊力\AppData\Local\Programs\Python\Python311\Lib\site-packages\dashscope\api_entities\http_request.py", line 501, in _handle_request
+    raise e
+  File "C:\Users\熊力\AppData\Local\Programs\Python\Python311\Lib\site-packages\dashscope\api_entities\http_request.py", line 475, in _handle_request
+    response = session.post(
+               ^^^^^^^^^^^^^
+  File "C:\Users\熊力\AppData\Local\Programs\Python\Python311\Lib\site-packages\requests\sessions.py", line 637, in post
+    return self.request("POST", url, data=data, json=json, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\熊力\AppData\Local\Programs\Python\Python311\Lib\site-packages\requests\sessions.py", line 589, in request
+    resp = self.send(prep, **send_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\熊力\AppData\Local\Programs\Python\Python311\Lib\site-packages\requests\sessions.py", line 703, in send
+    r = adapter.send(request, **kwargs)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\熊力\AppData\Local\Programs\Python\Python311\Lib\site-packages\requests\adapters.py", line 671, in send
+    raise ProxyError(e, request=request)
+requests.exceptions.ProxyError: HTTPSConnectionPool(host='dashscope.aliyuncs.com', port=443): Max retries exceeded with url: /api/v1/services/embeddings/text-embedding/text-embedding (Caused by ProxyError('Unable to connect to proxy', RemoteDisconnected('Remote end closed connection without response')))
+2026-03-27 15:30:57,151 - agent - INFO - vector_store.py:103 - [加载知识库]d:\python\AI大模型RAG与智能体开发\Agent小项目\data\九江-庐山.txt 内容加载成功
+2026-03-27 15:31:01,638 - agent - INFO - vector_store.py:103 - [加载知识库]d:\python\AI大模型RAG与智能体开发\Agent小项目\data\南昌-滕王阁.txt 内容加载成功
+2026-03-27 15:31:01,640 - agent - INFO - vector_store.py:81 - [加载知识库]d:\python\AI大模型RAG与智能体开发\Agent小项目\data\扫地机器人100问.pdf内容已经存在知识库内，跳过
+2026-03-27 15:31:01,640 - agent - INFO - vector_store.py:81 - [加载知识库]d:\python\AI大模型RAG与智能体开发\Agent小项目\data\扫地机器人100问2.txt内容已经存在知识库内，跳过
+2026-03-27 15:31:01,641 - agent - INFO - vector_store.py:81 - [加载知识库]d:\python\AI大模型RAG与智能体开发\Agent小项目\data\扫拖一体机器人100问.txt内容已经存在知识库内，跳过
+2026-03-27 15:31:01,642 - agent - INFO - vector_store.py:81 - [加载知识库]d:\python\AI大模型RAG与智能体开发\Agent小项目\data\故障排除.txt内容已经存在知识库内，跳过
+2026-03-27 15:31:04,193 - agent - INFO - vector_store.py:103 - [加载知识库]d:\python\AI大模型RAG与智能体开发\Agent小项目\data\景德镇-古窑.txt 内容加载成功
+2026-03-27 15:31:04,194 - agent - INFO - vector_store.py:81 - [加载知识库]d:\python\AI大模型RAG与智能体开发\Agent小项目\data\维护保养.txt内容已经存在知识库内，跳过
+2026-03-27 15:31:13,452 - agent - INFO - vector_store.py:103 - [加载知识库]d:\python\AI大模型RAG与智能体开发\Agent小项目\data\萍乡-武功山.txt 内容加载成功
+2026-03-27 15:31:13,453 - agent - INFO - vector_store.py:81 - [加载知识库]d:\python\AI大模型RAG与智能体开发\Agent小项目\data\选购指南.txt内容已经存在知识库内，跳过
+2026-03-27 17:05:22,747 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有1条消息。
+2026-03-27 17:05:22,749 - agent - DEBUG - middleware.py:42 - [log_before_model]HumanMessage | 这个星期天我去哪个景点玩比较好
+2026-03-27 17:13:20,398 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有1条消息。
+2026-03-27 17:13:20,398 - agent - DEBUG - middleware.py:42 - [log_before_model]HumanMessage | 这个星期天我去哪个景点玩比较好
+2026-03-27 17:13:25,944 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：get_user_location
+2026-03-27 17:13:25,944 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{}
+2026-03-27 17:13:25,945 - agent - INFO - middleware.py:24 - [tool monitor]工具get_user_location调用成功
+2026-03-27 17:13:25,945 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：get_current_month
+2026-03-27 17:13:25,946 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{}
+2026-03-27 17:13:25,946 - agent - ERROR - middleware.py:31 - 工具get_current_month调用失败，原因：module 'datetime' has no attribute 'now'
+2026-03-27 17:14:51,670 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有1条消息。
+2026-03-27 17:14:51,670 - agent - DEBUG - middleware.py:42 - [log_before_model]HumanMessage | 这个星期天我去哪个景点玩比较好
+2026-03-27 17:14:54,943 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：get_user_location
+2026-03-27 17:14:54,943 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{}
+2026-03-27 17:14:54,944 - agent - INFO - middleware.py:24 - [tool monitor]工具get_user_location调用成功
+2026-03-27 17:14:54,944 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：get_current_month
+2026-03-27 17:14:54,945 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{}
+2026-03-27 17:14:54,945 - agent - INFO - middleware.py:24 - [tool monitor]工具get_current_month调用成功
+2026-03-27 17:14:54,946 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有4条消息。
+2026-03-27 17:14:54,946 - agent - DEBUG - middleware.py:42 - [log_before_model]ToolMessage | 今天是：2026年03月27日 星期五
+2026-03-27 17:14:58,301 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：get_weather
+2026-03-27 17:14:58,301 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{'city': '合肥'}
+2026-03-27 17:14:59,835 - agent - INFO - middleware.py:24 - [tool monitor]工具get_weather调用成功
+2026-03-27 17:14:59,836 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有6条消息。
+2026-03-27 17:14:59,837 - agent - DEBUG - middleware.py:42 - [log_before_model]ToolMessage | 抱歉，没有找到 合肥 的天气信息。
+2026-03-27 17:15:03,324 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：rag_summarize
+2026-03-27 17:15:03,325 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{'query': '江西 春季 低强度 景点推荐'}
+2026-03-27 17:15:08,139 - agent - INFO - middleware.py:24 - [tool monitor]工具rag_summarize调用成功
+2026-03-27 17:15:08,141 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有8条消息。
+2026-03-27 17:15:08,141 - agent - DEBUG - middleware.py:42 - [log_before_model]ToolMessage | 景德镇古窑民俗博览区位于景德镇，强度低，适合春季游览，可体验陶瓷手工艺与历史文化。
+2026-03-27 17:17:56,343 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有1条消息。
+2026-03-27 17:17:56,344 - agent - DEBUG - middleware.py:42 - [log_before_model]HumanMessage | 这个星期天我去哪个景点玩比较好
+2026-03-27 17:18:01,697 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：get_user_location
+2026-03-27 17:18:01,698 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{}
+2026-03-27 17:18:01,698 - agent - INFO - middleware.py:24 - [tool monitor]工具get_user_location调用成功
+2026-03-27 17:18:01,699 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：get_current_month
+2026-03-27 17:18:01,699 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{}
+2026-03-27 17:18:01,700 - agent - INFO - middleware.py:24 - [tool monitor]工具get_current_month调用成功
+2026-03-27 17:18:01,700 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有4条消息。
+2026-03-27 17:18:01,701 - agent - DEBUG - middleware.py:42 - [log_before_model]ToolMessage | 今天是：2026年03月27日 星期五
+2026-03-27 17:18:11,424 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：get_weather
+2026-03-27 17:18:11,424 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{'city': '上饶'}
+2026-03-27 17:18:13,063 - agent - INFO - middleware.py:24 - [tool monitor]工具get_weather调用成功
+2026-03-27 17:18:13,064 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有6条消息。
+2026-03-27 17:18:13,065 - agent - DEBUG - middleware.py:42 - [log_before_model]ToolMessage | 抱歉，没有找到 上饶 的天气信息。
+2026-03-27 17:18:16,952 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：rag_summarize
+2026-03-27 17:18:16,953 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{'query': '上饶春季适合周末游玩的景点推荐 低强度'}
+2026-03-27 17:18:22,482 - agent - INFO - middleware.py:24 - [tool monitor]工具rag_summarize调用成功
+2026-03-27 17:18:22,483 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有8条消息。
+2026-03-27 17:18:22,483 - agent - DEBUG - middleware.py:42 - [log_before_model]ToolMessage | 上饶周边春季适合低强度周末游玩的景点中，景德镇古窑民俗博览区符合条件。该景点位于景德镇，属低强度游览，全年皆宜，春季尤佳，可体验陶瓷手工艺与历史文化。
+2026-03-27 17:22:28,256 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有1条消息。
+2026-03-27 17:22:28,257 - agent - DEBUG - middleware.py:42 - [log_before_model]HumanMessage | 这个星期天我去哪个景点玩比较好
+2026-03-27 17:22:32,539 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：get_user_location
+2026-03-27 17:22:32,540 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{}
+2026-03-27 17:22:32,541 - agent - INFO - middleware.py:24 - [tool monitor]工具get_user_location调用成功
+2026-03-27 17:22:32,541 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：get_current_month
+2026-03-27 17:22:32,541 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{}
+2026-03-27 17:22:32,542 - agent - INFO - middleware.py:24 - [tool monitor]工具get_current_month调用成功
+2026-03-27 17:22:32,543 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有4条消息。
+2026-03-27 17:22:32,543 - agent - DEBUG - middleware.py:42 - [log_before_model]ToolMessage | 今天是：2026年03月27日 星期五
+2026-03-27 17:22:35,202 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：get_weather
+2026-03-27 17:22:35,202 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{'city': '上饶'}
+2026-03-27 17:22:36,840 - agent - INFO - middleware.py:24 - [tool monitor]工具get_weather调用成功
+2026-03-27 17:22:36,841 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有6条消息。
+2026-03-27 17:22:36,842 - agent - DEBUG - middleware.py:42 - [log_before_model]ToolMessage | 抱歉，没有找到 上饶 的天气信息。+{'status': '0', 'info': 'SERVICE_NOT_AVAILABLE', 'infocode': '10002'}
+2026-03-27 17:22:41,871 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：rag_summarize
+2026-03-27 17:22:41,872 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{'query': '上饶春季适合周末游玩的景点推荐 低强度'}
+2026-03-27 17:22:50,970 - agent - INFO - middleware.py:24 - [tool monitor]工具rag_summarize调用成功
+2026-03-27 17:22:50,971 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有8条消息。
+2026-03-27 17:22:50,971 - agent - DEBUG - middleware.py:42 - [log_before_model]ToolMessage | 上饶周边春季适合低强度周末游玩的景点，可参考景德镇古窑民俗博览区。该景区位于景德镇，属低强度游览，适合春季出行，主要展示古代瓷业遗迹和陶瓷手工艺，兼具历史与研学价值。
+2026-03-27 17:47:26,032 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有1条消息。
+2026-03-27 17:47:26,032 - agent - DEBUG - middleware.py:42 - [log_before_model]HumanMessage | 这个星期天我去哪个景点玩比较好
+2026-03-27 17:47:29,703 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：get_user_location
+2026-03-27 17:47:29,703 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{}
+2026-03-27 17:47:29,704 - agent - INFO - middleware.py:24 - [tool monitor]工具get_user_location调用成功
+2026-03-27 17:47:29,704 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：get_current_month
+2026-03-27 17:47:29,705 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{}
+2026-03-27 17:47:29,705 - agent - INFO - middleware.py:24 - [tool monitor]工具get_current_month调用成功
+2026-03-27 17:47:29,706 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有4条消息。
+2026-03-27 17:47:29,706 - agent - DEBUG - middleware.py:42 - [log_before_model]ToolMessage | 今天是：2026年03月27日 星期五
+2026-03-27 17:47:33,187 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：get_weather
+2026-03-27 17:47:33,187 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{'city': '上饶'}
+2026-03-27 17:47:35,337 - agent - INFO - middleware.py:24 - [tool monitor]工具get_weather调用成功
+2026-03-27 17:47:35,338 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有6条消息。
+2026-03-27 17:47:35,339 - agent - DEBUG - middleware.py:42 - [log_before_model]ToolMessage | 抱歉，没有找到 上饶 的天气信息。+{'status': '0', 'info': 'SERVICE_NOT_AVAILABLE', 'infocode': '10002'}+https://restapi.amap.com/v3/weather/weatherinfo?city=361100&key=477975fbba4e5e34d5157ae11186475d
+2026-03-27 17:47:39,758 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：rag_summarize
+2026-03-27 17:47:39,759 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{'query': '上饶周边适合春季周末游玩的景点推荐 低强度'}
+2026-03-27 17:47:47,259 - agent - INFO - middleware.py:24 - [tool monitor]工具rag_summarize调用成功
+2026-03-27 17:47:47,260 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有8条消息。
+2026-03-27 17:47:47,260 - agent - DEBUG - middleware.py:42 - [log_before_model]ToolMessage | 上饶周边适合春季周末低强度游玩的景点可考虑南昌的滕王阁，该景点强度低，四季皆宜，春季亦适合游览。
+2026-03-27 17:52:39,989 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有1条消息。
+2026-03-27 17:52:39,989 - agent - DEBUG - middleware.py:42 - [log_before_model]HumanMessage | 这个星期天我去哪个景点玩比较好
+2026-03-27 17:52:43,966 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：get_user_location
+2026-03-27 17:52:43,967 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{}
+2026-03-27 17:52:43,967 - agent - INFO - middleware.py:24 - [tool monitor]工具get_user_location调用成功
+2026-03-27 17:52:43,967 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：get_current_month
+2026-03-27 17:52:43,968 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{}
+2026-03-27 17:52:43,968 - agent - INFO - middleware.py:24 - [tool monitor]工具get_current_month调用成功
+2026-03-27 17:52:43,969 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有4条消息。
+2026-03-27 17:52:43,969 - agent - DEBUG - middleware.py:42 - [log_before_model]ToolMessage | 今天是：2026年03月27日 星期五
+2026-03-27 17:52:48,368 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：get_weather
+2026-03-27 17:52:48,368 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{'city': '婺源'}
+2026-03-27 17:52:50,004 - agent - INFO - middleware.py:24 - [tool monitor]工具get_weather调用成功
+2026-03-27 17:52:50,006 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有6条消息。
+2026-03-27 17:52:50,006 - agent - DEBUG - middleware.py:42 - [log_before_model]ToolMessage | 【江西省上饶市婺源县实时天气】
+天气：2026-03-27 17:38:30
+状况：阴
+温度：18℃
+风向：西风
+湿度：75%
+2026-03-27 17:52:53,387 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：rag_summarize
+2026-03-27 17:52:53,387 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{'query': '婺源春季景点推荐 低强度'}
+2026-03-27 17:52:57,590 - agent - INFO - middleware.py:24 - [tool monitor]工具rag_summarize调用成功
+2026-03-27 17:52:57,591 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有8条消息。
+2026-03-27 17:52:57,592 - agent - DEBUG - middleware.py:42 - [log_before_model]ToolMessage | 参考资料中未包含婺源的景点信息。
+2026-03-27 17:53:03,525 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：rag_summarize
+2026-03-27 17:53:03,525 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{'query': '江西春季适合周末游玩的低强度景点'}
+2026-03-27 17:53:10,590 - agent - INFO - middleware.py:24 - [tool monitor]工具rag_summarize调用成功
+2026-03-27 17:53:10,591 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有10条消息。
+2026-03-27 17:53:10,591 - agent - DEBUG - middleware.py:42 - [log_before_model]ToolMessage | 景德镇古窑民俗博览区位于景德镇，强度低，适合春季周末游玩，可体验陶瓷手工艺与历史文化。
+2026-03-27 18:00:06,105 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有1条消息。
+2026-03-27 18:00:06,106 - agent - DEBUG - middleware.py:42 - [log_before_model]HumanMessage | 这个星期天我去哪个景点玩比较好
+2026-03-27 18:00:15,450 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：get_current_month
+2026-03-27 18:00:15,451 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{}
+2026-03-27 18:00:15,451 - agent - INFO - middleware.py:24 - [tool monitor]工具get_current_month调用成功
+2026-03-27 18:00:15,452 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：get_user_location
+2026-03-27 18:00:15,452 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{}
+2026-03-27 18:00:15,453 - agent - INFO - middleware.py:24 - [tool monitor]工具get_user_location调用成功
+2026-03-27 18:00:15,453 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有4条消息。
+2026-03-27 18:00:15,454 - agent - DEBUG - middleware.py:42 - [log_before_model]ToolMessage | 婺源
+2026-03-27 18:00:19,592 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：get_weather
+2026-03-27 18:00:19,592 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{'city': '婺源'}
+2026-03-27 18:00:21,282 - agent - INFO - middleware.py:24 - [tool monitor]工具get_weather调用成功
+2026-03-27 18:00:21,284 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有6条消息。
+2026-03-27 18:00:21,284 - agent - DEBUG - middleware.py:42 - [log_before_model]ToolMessage | 【江西省上饶市婺源县实时天气】
+天气：2026-03-27 17:38:30
+状况：阴
+温度：18℃
+风向：西风
+湿度：75%
+2026-03-27 18:00:27,217 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：rag_summarize
+2026-03-27 18:00:27,217 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{'query': '婺源 春季 3月底 油菜花 最佳观赏地 强度低'}
+2026-03-27 18:00:32,079 - agent - INFO - middleware.py:24 - [tool monitor]工具rag_summarize调用成功
+2026-03-27 18:00:32,080 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有8条消息。
+2026-03-27 18:00:32,080 - agent - DEBUG - middleware.py:42 - [log_before_model]ToolMessage | 参考资料中未提及婺源、油菜花或3月底春季观赏相关信息。
+2026-03-27 18:00:36,272 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：rag_summarize
+2026-03-27 18:00:36,273 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{'query': '婺源 油菜花 观赏季节 推荐村落'}
+2026-03-27 18:00:43,400 - agent - INFO - middleware.py:24 - [tool monitor]工具rag_summarize调用成功
+2026-03-27 18:00:43,401 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有10条消息。
+2026-03-27 18:00:43,401 - agent - DEBUG - middleware.py:42 - [log_before_model]ToolMessage | 参考资料中未提及婺源油菜花的观赏季节及推荐村落。
+2026-03-27 18:00:46,724 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：rag_summarize
+2026-03-27 18:00:46,725 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{'query': '江西春季旅游景点推荐 低强度'}
+2026-03-27 18:00:51,914 - agent - INFO - middleware.py:24 - [tool monitor]工具rag_summarize调用成功
+2026-03-27 18:00:51,915 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有12条消息。
+2026-03-27 18:00:51,915 - agent - DEBUG - middleware.py:42 - [log_before_model]ToolMessage | 根据参考资料，江西春季适合低强度旅游的景点未被明确提及。庐山适合夏、冬季，强度为中；武功山适合春、夏、秋季，但强度为高。
+2026-03-27 18:16:17,116 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有1条消息。
+2026-03-27 18:16:17,116 - agent - DEBUG - middleware.py:42 - [log_before_model]HumanMessage | 这个星期天我去哪个景点玩比较好
+2026-03-27 18:16:22,187 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：get_current_month
+2026-03-27 18:16:22,187 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{}
+2026-03-27 18:16:22,188 - agent - INFO - middleware.py:24 - [tool monitor]工具get_current_month调用成功
+2026-03-27 18:16:22,188 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有3条消息。
+2026-03-27 18:16:22,189 - agent - DEBUG - middleware.py:42 - [log_before_model]ToolMessage | 今天是：2026年03月27日 星期五
+2026-03-27 18:16:27,220 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：rag_summarize
+2026-03-27 18:16:27,221 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{'query': '江西 春季 3月 热门景点'}
+2026-03-27 18:16:47,272 - agent - ERROR - middleware.py:31 - 工具rag_summarize调用失败，原因：HTTPSConnectionPool(host='dashscope.aliyuncs.com', port=443): Max retries exceeded with url: /api/v1/services/embeddings/text-embedding/text-embedding (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)')))
+2026-03-27 18:18:28,664 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有1条消息。
+2026-03-27 18:18:28,665 - agent - DEBUG - middleware.py:42 - [log_before_model]HumanMessage | 这个星期天我去哪个景点玩比较好
+2026-03-27 18:18:31,003 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：get_current_month
+2026-03-27 18:18:31,004 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{}
+2026-03-27 18:18:31,004 - agent - INFO - middleware.py:24 - [tool monitor]工具get_current_month调用成功
+2026-03-27 18:18:31,005 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有3条消息。
+2026-03-27 18:18:31,005 - agent - DEBUG - middleware.py:42 - [log_before_model]ToolMessage | 今天是：2026年03月27日 星期五
+2026-03-27 18:18:34,546 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：rag_summarize
+2026-03-27 18:18:34,547 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{'query': '江西 春季 3月 热门景点'}
+2026-03-27 18:18:38,736 - agent - INFO - middleware.py:24 - [tool monitor]工具rag_summarize调用成功
+2026-03-27 18:18:38,737 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有5条消息。
+2026-03-27 18:18:38,738 - agent - DEBUG - middleware.py:42 - [log_before_model]ToolMessage | 江西春季3月热门景点中，武功山国家级风景名胜区适合游览，其以高山草甸著称，适合登山、露营和摄影，春季为适宜季节之一；而庐山风景名胜区主要推荐夏季避暑和冬季赏雪，未提及春季3月为适合季节。
+2026-03-27 18:18:45,050 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：get_weather
+2026-03-27 18:18:45,050 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{'city': '萍乡市'}
+2026-03-27 18:18:46,668 - agent - INFO - middleware.py:24 - [tool monitor]工具get_weather调用成功
+2026-03-27 18:18:46,670 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有7条消息。
+2026-03-27 18:18:46,670 - agent - DEBUG - middleware.py:42 - [log_before_model]ToolMessage | 【江西省萍乡市实时天气】
+天气：2026-03-27 18:08:12
+状况：小雨
+温度：17℃
+风向：西南风
+湿度：100%
+2026-03-27 18:18:52,100 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：rag_summarize
+2026-03-27 18:18:52,101 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{'query': '江西 春季 3月 室内景点 或 晴天城市'}
+2026-03-27 18:18:58,447 - agent - INFO - middleware.py:24 - [tool monitor]工具rag_summarize调用成功
+2026-03-27 18:18:58,448 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有9条消息。
+2026-03-27 18:18:58,448 - agent - DEBUG - middleware.py:42 - [log_before_model]ToolMessage | 江西3月春季适合的室内或晴天城市景点包括：萍乡的武功山国家级风景名胜区（适合春、夏、秋，以高山草甸、登山、露营为特色）和景德镇的古窑民俗博览区（四季皆宜，属低强度室内文化景点，展示陶瓷历史与手工艺）。庐山风景名胜区主要适合夏、冬季，不推荐3月前往。
+2026-03-27 18:19:00,861 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：get_weather
+2026-03-27 18:19:00,861 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{'city': '景德镇市'}
+2026-03-27 18:19:02,646 - agent - INFO - middleware.py:24 - [tool monitor]工具get_weather调用成功
+2026-03-27 18:19:02,648 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有11条消息。
+2026-03-27 18:19:02,648 - agent - DEBUG - middleware.py:42 - [log_before_model]ToolMessage | 【江西省景德镇市实时天气】
+天气：2026-03-27 18:08:13
+状况：阴
+温度：19℃
+风向：东北风
+湿度：70%
+2026-03-27 18:29:45,517 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有1条消息。
+2026-03-27 18:29:45,517 - agent - DEBUG - middleware.py:42 - [log_before_model]HumanMessage | 这个星期天我去哪个景点玩比较好
+2026-03-27 18:29:50,310 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：get_current_month
+2026-03-27 18:29:50,311 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{}
+2026-03-27 18:29:50,311 - agent - INFO - middleware.py:24 - [tool monitor]工具get_current_month调用成功
+2026-03-27 18:29:50,312 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有3条消息。
+2026-03-27 18:29:50,312 - agent - DEBUG - middleware.py:42 - [log_before_model]ToolMessage | 今天是：2026年03月27日 星期五
+2026-03-27 18:29:54,410 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：rag_summarize
+2026-03-27 18:29:54,410 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{'query': '江西春季热门景点推荐 3月底4月初'}
+2026-03-27 18:30:00,172 - agent - INFO - middleware.py:24 - [tool monitor]工具rag_summarize调用成功
+2026-03-27 18:30:00,174 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有5条消息。
+2026-03-27 18:30:00,174 - agent - DEBUG - middleware.py:42 - [log_before_model]ToolMessage | 3月底4月初江西春季热门景点推荐：滕王阁（南昌），适合春、夏、秋、冬四季游览，以历史名胜和赣江夜景著称；庐山风景名胜区（九江）主要适合夏、冬季，春季未被列为适宜季节。
+2026-03-27 18:30:07,001 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：get_weather
+2026-03-27 18:30:07,002 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{'city': '南昌'}
+2026-03-27 18:30:08,637 - agent - INFO - middleware.py:24 - [tool monitor]工具get_weather调用成功
+2026-03-27 18:30:08,638 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有7条消息。
+2026-03-27 18:30:08,639 - agent - DEBUG - middleware.py:42 - [log_before_model]ToolMessage | 天气查询服务出错: 'lives'
+2026-03-27 18:30:13,658 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：get_weather
+2026-03-27 18:30:13,659 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{'city': '南昌市'}
+2026-03-27 18:30:15,723 - agent - INFO - middleware.py:24 - [tool monitor]工具get_weather调用成功
+2026-03-27 18:30:15,724 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有9条消息。
+2026-03-27 18:30:15,724 - agent - DEBUG - middleware.py:42 - [log_before_model]ToolMessage | 天气查询服务出错: 'lives'
+2026-03-27 18:48:53,591 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有1条消息。
+2026-03-27 18:48:53,592 - agent - DEBUG - middleware.py:42 - [log_before_model]HumanMessage | 这个星期天我去哪个景点玩比较好
+2026-03-27 18:49:45,644 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有1条消息。
+2026-03-27 18:49:45,644 - agent - DEBUG - middleware.py:42 - [log_before_model]HumanMessage | 这个星期天我去哪个景点玩比较好
+2026-03-27 18:49:48,759 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：get_current_month
+2026-03-27 18:49:48,760 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{}
+2026-03-27 18:49:48,760 - agent - INFO - middleware.py:24 - [tool monitor]工具get_current_month调用成功
+2026-03-27 18:49:48,761 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有3条消息。
+2026-03-27 18:49:48,761 - agent - DEBUG - middleware.py:42 - [log_before_model]ToolMessage | 今天是：2026年03月27日 星期五
+2026-03-27 18:49:51,813 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：rag_summarize
+2026-03-27 18:49:51,814 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{'query': '江西春季热门景点推荐 3月底4月初'}
+2026-03-27 18:49:56,626 - agent - INFO - middleware.py:24 - [tool monitor]工具rag_summarize调用成功
+2026-03-27 18:49:56,627 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有5条消息。
+2026-03-27 18:49:56,627 - agent - DEBUG - middleware.py:42 - [log_before_model]ToolMessage | 3月底4月初江西春季热门景点推荐：滕王阁（南昌），适合四季游览，以历史文化和赣江夜景著称；庐山风景名胜区（九江）主要适合夏冬两季，春季未被参考资料列为适宜时段。
+2026-03-27 18:49:59,716 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：get_weather
+2026-03-27 18:49:59,717 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{'city': '南昌'}
+2026-03-27 18:50:01,252 - agent - INFO - middleware.py:24 - [tool monitor]工具get_weather调用成功
+2026-03-27 18:50:01,254 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有7条消息。
+2026-03-27 18:50:01,254 - agent - DEBUG - middleware.py:42 - [log_before_model]ToolMessage | 【江西省南昌市出行天气参考】
+数据发布时间：2026-03-27 18:33:57
+- 2026-03-27: 阴, 温度 13℃ ~ 21℃
+- 2026-03-28: 阴, 温度 14℃ ~ 22℃
+- 2026-03-29: 雷阵雨, 温度 16℃ ~ 23℃
+2026-03-27 18:59:33,709 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有1条消息。
+2026-03-27 18:59:33,709 - agent - DEBUG - middleware.py:42 - [log_before_model]HumanMessage | 这个星期天我去哪个景点玩比较好
+2026-03-27 18:59:39,089 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：get_current_month
+2026-03-27 18:59:39,090 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：rag_summarize
+2026-03-27 18:59:39,096 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{}
+2026-03-27 18:59:39,096 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{'query': '江西热门景点推荐'}
+2026-03-27 18:59:39,097 - agent - INFO - middleware.py:24 - [tool monitor]工具get_current_month调用成功
+2026-03-27 18:59:46,762 - agent - INFO - middleware.py:24 - [tool monitor]工具rag_summarize调用成功
+2026-03-27 18:59:46,764 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有4条消息。
+2026-03-27 18:59:46,764 - agent - DEBUG - middleware.py:42 - [log_before_model]ToolMessage | 江西热门景点推荐包括：  
+1. 庐山风景名胜区（九江）：以“雄、奇、险、秀”著称，是著名避暑胜地，夏季凉爽，冬季可观雾凇雪景，适合中强度游览。  
+2. 滕王阁（南昌）：江南三大名楼之一，因《滕王阁序》闻名，四季皆宜，可登阁观赣江日落、欣赏夜景及《寻梦滕王阁》光影秀，参与诗词背诵免票活动或赣江夜游。
+2026-03-27 18:59:50,252 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：get_weather
+2026-03-27 18:59:50,252 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：get_weather
+2026-03-27 18:59:50,252 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{'city': '九江'}
+2026-03-27 18:59:50,253 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{'city': '南昌'}
+2026-03-27 18:59:51,994 - agent - INFO - middleware.py:24 - [tool monitor]工具get_weather调用成功
+2026-03-27 18:59:52,065 - agent - INFO - middleware.py:24 - [tool monitor]工具get_weather调用成功
+2026-03-27 18:59:52,067 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有7条消息。
+2026-03-27 18:59:52,067 - agent - DEBUG - middleware.py:42 - [log_before_model]ToolMessage | 【江西省南昌市出行天气参考】
+数据发布时间：2026-03-27 18:33:57
+- 2026-03-27: 阴, 温度 13℃ ~ 21℃
+- 2026-03-28: 阴, 温度 14℃ ~ 22℃
+- 2026-03-29: 雷阵雨, 温度 16℃ ~ 23℃
